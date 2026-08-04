@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportsZ – Learn Sports. Enjoy Every Match.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="navbar">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">Sports<span>Z</span></a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#" class="nav__link active">Home</a>
+        <a href="#sports" class="nav__link nav__link--dropdown">Sports <i class="fa-solid fa-chevron-down fa-xs"></i></a>
+        <a href="#guides" class="nav__link">Beginner Guides</a>
+        <a href="#why" class="nav__link">Why?</a>
+        <a href="#players" class="nav__link">Players</a>
+        <a href="#tournament" class="nav__link">Tournaments</a>
+        <a href="#" class="nav__link">History</a>
+      </nav>
+
+      <div class="nav__right">
+        <div class="nav__search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search..." />
+        </div>
+        <button class="nav__theme" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+        <a href="login.html" class="btn btn--primary nav__cta">Sign In</a>
+      </div>
+
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__left reveal">
+          <p class="hero__eyebrow">The #1 Sports Learning Platform</p>
+          <h1 class="hero__headline">
+            Learn Sports.<br />
+            <span class="hero__headline--accent">Enjoy Every Match.</span>
+          </h1>
+          <p class="hero__sub">SportsZ helps you understand any sport with easy guides, real examples, and the stories behind every rule.</p>
+          <div class="hero__actions">
+            <a href="#guides" class="btn btn--primary hero__btn">Start Learning <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#sports" class="btn btn--ghost">Browse Sports</a>
+          </div>
+          <div class="hero__badges">
+            <span class="hero__badge"><i class="fa-solid fa-user-graduate"></i> Beginner Friendly</span>
+            <span class="hero__badge"><i class="fa-solid fa-book-open"></i> Well Explained</span>
+            <span class="hero__badge"><i class="fa-solid fa-rotate"></i> Always Updated</span>
+          </div>
+        </div>
+
+        <div class="hero__right reveal reveal--right">
+          <div class="hero__visual">
+            <div class="hero__img-wrap">
+              <img src="bglogin.png" alt="Cricket player" class="hero__img hero__img--main" />
+              <div class="hero__accent-dot"></div>
+              <div class="hero__accent-tri"></div>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <strong>500+</strong>
+                <span>Articles</span>
+              </div>
+              <div class="hero__stat">
+                <strong>25+</strong>
+                <span>Sports</span>
+              </div>
+              <div class="hero__stat">
+                <strong>10K+</strong>
+                <span>Readers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORE SPORTS -->
+    <section class="sports" id="sports">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Explore Sports</h2>
+          <a href="#" class="section-link">View all sports <i class="fa-solid fa-arrow-right fa-xs"></i></a>
+        </div>
+        <div class="sports__grid reveal">
+          <div class="sport-card">
+            <div class="sport-card__icon sport-card__icon--cricket"><i class="fa-solid fa-cricket-bat-ball"></i></div>
+            <h3 class="sport-card__name">Cricket</h3>
+            <p class="sport-card__count">350+ Articles</p>
+            <a href="#" class="sport-card__arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="sport-card">
+            <div class="sport-card__icon sport-card__icon--football"><i class="fa-solid fa-futbol"></i></div>
+            <h3 class="sport-card__name">Football</h3>
+            <p class="sport-card__count">420+ Articles</p>
+            <a href="#" class="sport-card__arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="sport-card">
+            <div class="sport-card__icon sport-card__icon--basketball"><i class="fa-solid fa-basketball"></i></div>
+            <h3 class="sport-card__name">Basketball</h3>
+            <p class="sport-card__count">230+ Articles</p>
+            <a href="#" class="sport-card__arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="sport-card">
+            <div class="sport-card__icon sport-card__icon--tennis"><i class="fa-solid fa-baseball"></i></div>
+            <h3 class="sport-card__name">Tennis</h3>
+            <p class="sport-card__count">180+ Articles</p>
+            <a href="#" class="sport-card__arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="sport-card">
+            <div class="sport-card__icon sport-card__icon--formula"><i class="fa-solid fa-flag-checkered"></i></div>
+            <h3 class="sport-card__name">Formula 1</h3>
+            <p class="sport-card__count">160+ Articles</p>
+            <a href="#" class="sport-card__arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="sport-card">
+            <div class="sport-card__icon sport-card__icon--olympics"><i class="fa-solid fa-medal"></i></div>
+            <h3 class="sport-card__name">Olympics</h3>
+            <p class="sport-card__count">200+ Articles</p>
+            <a href="#" class="sport-card__arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEGINNER GUIDES -->
+    <section class="guides" id="guides">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">New to Sports? Start Here</h2>
+          <a href="#" class="section-link">View all guides <i class="fa-solid fa-arrow-right fa-xs"></i></a>
+        </div>
+        <div class="guides__grid reveal">
+          <div class="guide-card">
+            <div class="guide-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=400&q=80" alt="Cricket" class="guide-card__img" />
+              <span class="guide-card__read">10 min read</span>
+            </div>
+            <div class="guide-card__body">
+              <h3 class="guide-card__title">Learn Cricket in 10 Minutes</h3>
+              <p class="guide-card__desc">Everything you need to know to watch your first match.</p>
+              <a href="#" class="guide-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=400&q=80" alt="Football" class="guide-card__img" />
+              <span class="guide-card__read">15 min read</span>
+            </div>
+            <div class="guide-card__body">
+              <h3 class="guide-card__title">Learn Football in 15 Minutes</h3>
+              <p class="guide-card__desc">Rules, positions, terms and basics explained simply.</p>
+              <a href="#" class="guide-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&q=80" alt="Basketball" class="guide-card__img" />
+              <span class="guide-card__read">12 min read</span>
+            </div>
+            <div class="guide-card__body">
+              <h3 class="guide-card__title">Learn Basketball in 12 Minutes</h3>
+              <p class="guide-card__desc">Understand the game, scoring, and positions.</p>
+              <a href="#" class="guide-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=400&q=80" alt="Tennis" class="guide-card__img" />
+              <span class="guide-card__read">10 min read</span>
+            </div>
+            <div class="guide-card__body">
+              <h3 class="guide-card__title">Learn Tennis in 10 Minutes</h3>
+              <p class="guide-card__desc">Scoring, rules, shots and match formats.</p>
+              <a href="#" class="guide-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY SECTION -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Ever Wondered Why?</h2>
+          <a href="#" class="section-link">View all <i class="fa-solid fa-arrow-right fa-xs"></i></a>
+        </div>
+        <div class="why__grid reveal">
+          <div class="why-card">
+            <div class="why-card__icon"><i class="fa-solid fa-circle-question"></i></div>
+            <h3 class="why-card__title">Why is the cricket ball made of leather?</h3>
+            <div class="why-card__bar"></div>
+            <p class="why-card__desc">Understand the science and history behind it.</p>
+            <a href="#" class="why-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><i class="fa-solid fa-futbol"></i></div>
+            <h3 class="why-card__title">Why is football played for 90 minutes?</h3>
+            <div class="why-card__bar"></div>
+            <p class="why-card__desc">The reason behind the clock.</p>
+            <a href="#" class="why-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><i class="fa-solid fa-users"></i></div>
+            <h3 class="why-card__title">Why are there 11 players in a team?</h3>
+            <div class="why-card__bar"></div>
+            <p class="why-card__desc">History, strategy and practical reasons.</p>
+            <a href="#" class="why-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><i class="fa-solid fa-baseball"></i></div>
+            <h3 class="why-card__title">Why are tennis balls yellow?</h3>
+            <div class="why-card__bar"></div>
+            <p class="why-card__desc">The science of visibility and performance.</p>
+            <a href="#" class="why-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><i class="fa-solid fa-whistle"></i></div>
+            <h3 class="why-card__title">Why do referees add extra time?</h3>
+            <div class="why-card__bar"></div>
+            <p class="why-card__desc">What influences added time in matches?</p>
+            <a href="#" class="why-card__more"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOURNAMENT COUNTDOWN -->
+    <section class="tournament" id="tournament">
+      <div class="container tournament__inner reveal">
+        <div class="tournament__left">
+          <p class="tournament__eyebrow">Tournament Spotlight</p>
+          <h2 class="tournament__title">ICC Men's Cricket World Cup 2023</h2>
+          <p class="tournament__desc">The biggest battle in cricket. Learn the format, teams, players, history and everything you should know before the first ball.</p>
+          <a href="#" class="btn btn--orange">Explore World Cup <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="tournament__right">
+          <div class="countdown" id="countdown">
+            <div class="countdown__unit">
+              <span class="countdown__num" id="cd-days">00</span>
+              <span class="countdown__label">DAYS</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__num" id="cd-hrs">00</span>
+              <span class="countdown__label">HRS</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__num" id="cd-mins">00</span>
+              <span class="countdown__label">MINS</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__num" id="cd-secs">00</span>
+              <span class="countdown__label">SECS</span>
+            </div>
+          </div>
+          <div class="tournament__trophy">
+            <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=300&q=80" alt="Trophy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAYERS -->
+    <section class="players" id="players">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Players to Know</h2>
+          <a href="#" class="section-link">View all players <i class="fa-solid fa-arrow-right fa-xs"></i></a>
+        </div>
+        <div class="players__grid reveal">
+          <div class="player-card">
+            <div class="player-card__img-wrap">
+              <img src="virat.jpg" alt="Virat Kohli" class="player-card__img" />
+            </div>
+            <div class="player-card__info">
+              <h3 class="player-card__name">Virat Kohli</h3>
+              <p class="player-card__sport">Cricket</p>
+            </div>
+            <a href="#" class="player-card__btn"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="player-card">
+            <div class="player-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=200&q=80" alt="Lionel Messi" class="player-card__img" />
+            </div>
+            <div class="player-card__info">
+              <h3 class="player-card__name">Lionel Messi</h3>
+              <p class="player-card__sport">Football</p>
+            </div>
+            <a href="#" class="player-card__btn"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="player-card">
+            <div class="player-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=200&q=80" alt="LeBron James" class="player-card__img" />
+            </div>
+            <div class="player-card__info">
+              <h3 class="player-card__name">LeBron James</h3>
+              <p class="player-card__sport">Basketball</p>
+            </div>
+            <a href="#" class="player-card__btn"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="player-card">
+            <div class="player-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=200&q=80" alt="Novak Djokovic" class="player-card__img" />
+            </div>
+            <div class="player-card__info">
+              <h3 class="player-card__name">Novak Djokovic</h3>
+              <p class="player-card__sport">Tennis</p>
+            </div>
+            <a href="#" class="player-card__btn"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="player-card">
+            <div class="player-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=200&q=80" alt="Max Verstappen" class="player-card__img" />
+            </div>
+            <div class="player-card__info">
+              <h3 class="player-card__name">Max Verstappen</h3>
+              <p class="player-card__sport">Formula 1</p>
+            </div>
+            <a href="#" class="player-card__btn"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="player-card">
+            <div class="player-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=200&q=80" alt="M. Phelps" class="player-card__img" />
+            </div>
+            <div class="player-card__info">
+              <h3 class="player-card__name">M. Phelps</h3>
+              <p class="player-card__sport">Swimming</p>
+            </div>
+            <a href="#" class="player-card__btn"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES STRIP -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="features__grid reveal">
+          <div class="feature-item">
+            <div class="feature-item__icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="feature-item__body">
+              <h3>Simple Explanations</h3>
+              <p>We break down complex concepts into easy language.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__icon feature-item__icon--orange"><i class="fa-solid fa-trophy"></i></div>
+            <div class="feature-item__body">
+              <h3>Real Examples</h3>
+              <p>Learn with real match examples and historic moments.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__icon feature-item__icon--purple"><i class="fa-solid fa-fire"></i></div>
+            <div class="feature-item__body">
+              <h3>Fun Facts</h3>
+              <p>Discover interesting facts that make sports more exciting.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__icon feature-item__icon--green"><i class="fa-solid fa-user-group"></i></div>
+            <div class="feature-item__body">
+              <h3>Beginner Friendly</h3>
+              <p>Perfect for anyone watching their first match.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" id="cta">
+      <div class="container cta-banner__inner reveal">
+        <div class="cta-banner__text">
+          <h2 class="cta-banner__title">Ready to understand sports like never before?</h2>
+          <p class="cta-banner__sub">Join 10,000+ readers who learn something new every day.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="#" class="btn btn--primary cta-banner__btn">Get Started Free <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn--ghost-white">Explore Content</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">Sports<span>Z</span></a>
+        <p class="footer__tagline">Your ultimate sports learning platform. Understand every game. Enjoy every match.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Explore</h4>
+        <ul class="footer__list">
+          <li><a href="#">Sports</a></li>
+          <li><a href="#">Beginner Guides</a></li>
+          <li><a href="#">Why?</a></li>
+          <li><a href="#">Tournaments</a></li>
+          <li><a href="#">History</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Categories</h4>
+        <ul class="footer__list">
+          <li><a href="#">Rules</a></li>
+          <li><a href="#">Players</a></li>
+          <li><a href="#">Equipment</a></li>
+          <li><a href="#">Strategies</a></li>
+          <li><a href="#">Records</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Resources</h4>
+        <ul class="footer__list">
+          <li><a href="#">Glossary</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--newsletter">
+        <h4 class="footer__col-title">Newsletter</h4>
+        <p class="footer__newsletter-desc">Get the best sports stories and learning guides in your inbox.</p>
+        <div class="footer__newsletter-form">
+          <input type="email" placeholder="Enter your email" class="footer__newsletter-input" />
+          <button class="btn btn--primary footer__newsletter-btn">Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2024 SportsZ. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
